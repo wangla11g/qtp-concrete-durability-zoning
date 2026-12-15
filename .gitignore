@@ -1,0 +1,34 @@
+# Python / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Large geospatial & climate datasets
+data/raw/
+data/golmud_qgis/
+data/osm_qinghai/
+*.nc
+*.nc4
+*.tif
+*.tiff
+*.gpkg
+*.gpkg-wal
+*.gpkg-shm
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+*.qgz
+*.qgs
+
+# Temporary outputs & OS artifacts
+outputs/
+*.png
+*.pdf
+*.docx
+*.xlsx
+.DS_Store
+Thumbs.db

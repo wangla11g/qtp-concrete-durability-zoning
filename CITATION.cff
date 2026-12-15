@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Climate-driven shifts in coupled salt and freeze-thaw durability of Qinghai-Tibet Plateau concrete"
+type: software
+license: MIT
+authors:
+  - family-names: Wang
+    given-names: Lang
+  - family-names: Gu
+    given-names: Xiang-Lin
+  - family-names: Zhang
+    given-names: Wei-Ping
+  - family-names: Jiang
+    given-names: Zhi-Lu
+  - family-names: Yu
+    given-names: Qian-Qian
+  - family-names: Lamb
+    given-names: Alex
+keywords:
+  - concrete durability
+  - Qinghai-Tibet Plateau
+  - CMIP6
+  - freeze-thaw cycles
+  - salt attack
+  - environmental zoning

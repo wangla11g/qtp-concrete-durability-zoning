@@ -1,0 +1,12 @@
+# Core numerical, geospatial and tabular dependencies
+numpy>=1.24
+pandas>=2.0
+shapely>=2.0
+pyproj>=3.6
+GDAL>=3.6
+Pillow>=10.0
+matplotlib>=3.7
+openpyxl>=3.1
+
+# Note: Scripts under src/04_figures_qgis/ additionally require PyQGIS
+# (bundled with QGIS 3.44 LTR; run via the QGIS Python interpreter).
