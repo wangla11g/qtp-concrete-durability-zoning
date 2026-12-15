@@ -1,6 +1,6 @@
-# Climate-driven shifts in coupled salt and freeze–thaw durability of Qinghai–Tibet Plateau concrete
+# Dynamic shifting salt and freeze–thaw durability risks for Qinghai–Tibet Plateau concrete infrastructure
 
-Code repository accompanying the manuscript *"Climate-driven shifts in coupled salt and freeze–thaw durability of Qinghai–Tibet Plateau concrete"* (Lang Wang, Xiang-Lin Gu, Wei-Ping Zhang, Zhi-Lu Jiang, Qian-Qian Yu* & Alex Lamb).
+Code repository accompanying the manuscript *"Dynamic shifting salt and freeze–thaw durability risks for Qinghai–Tibet Plateau concrete infrastructure"* (Lang Wang, Xiang-Lin Gu, Wei-Ping Zhang, Zhi-Lu Jiang, Qian-Qian Yu* & Alex Lamb).
 
 ---
 
